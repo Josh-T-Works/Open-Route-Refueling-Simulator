@@ -13,7 +13,7 @@ A Python simulation that models a directed network of gas stations with randomiz
   - `greedyPath()` — Always moves to the reachable station with the lowest fuel price.
   - `floydWarshallPath()` — Follows the shortest-distance path using the Floyd-Warshall next-hop matrix.
   - `randomPath()` — Selects a random reachable neighbor at each step.
-  - `mixedPath()` — First Half of Path: Always moves to the furthest reachable station; Second Half of Path: Always moves to the reachable station with the lowest fuel price.
+  - `mixedPath()` — First half of path: Always moves to the furthest reachable station; Second half of path: Always moves to the reachable station with the lowest fuel price.
   - `balancedPath()` — Always moves the the station with the best distance:price ratio.
 
 (Test results are also stored in this repo.) 
