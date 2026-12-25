@@ -16,8 +16,6 @@ A Python simulation that models a directed network of gas stations with randomiz
   - `mixedPath()` — First half of path: Always moves to the furthest reachable station; Second half of path: Always moves to the reachable station with the lowest fuel price.
   - `balancedPath()` — Always moves the the station with the best distance:price ratio.
 
-(Test results are also stored in this repo.) 
-
 ## Dependencies
 
 - Python 3.x
